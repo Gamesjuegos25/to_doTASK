@@ -1,0 +1,59 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.columns {
+  display: flex;
+  justify-content: space-around;
+  width: 80%;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+.column {
+  flex: 1;
+  background-color: #f4f5f7;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 300px;
+  border: 2px dashed gray;
+}
+
+.task {
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px 0;
+  cursor: grab;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Colores según estado */
+.task.Por\ hacer {
+  background-color: #c50909; 
+}
+.task.Pendiente {
+  background-color: #03a9f4; 
+  color: white;
+}
+.task.Terminada {
+  background-color: #4caf50; 
+  color: white;
+}
+
+
+.modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex; align-items: center; justify-content: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
